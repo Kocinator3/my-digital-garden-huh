@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/cestina/mluvnice/lexikologie/","created":"2026-11-09T08:24:53.733+01:00","updated":"2026-11-23T08:50:00.393+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/cestina/mluvnice/lexikologie/","created":"2026-11-12T18:15:58.078+01:00","updated":"2026-11-23T09:02:48.768+01:00","dg-note-properties":{}}
 ---
 
 **nauka o slovní zásobě**

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/zsv/politologie/stat/","created":"2026-11-27T09:10:31.858+01:00","updated":"2026-11-27T11:02:14.789+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/zsv/politologie/stat/","created":"2026-11-28T17:32:54.740+01:00","updated":"2026-11-27T11:03:23.260+01:00","dg-note-properties":{}}
 ---
 
 # Koncepce vzniku státu

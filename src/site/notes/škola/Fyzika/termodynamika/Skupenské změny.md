@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/fyzika/termodynamika/skupenske-zmeny/","created":"2026-11-25T12:16:00.321+01:00","updated":"2026-11-25T12:38:57.386+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/fyzika/termodynamika/skupenske-zmeny/","created":"2026-11-26T18:13:37.307+01:00","updated":"2026-11-26T08:18:27.618+01:00","dg-note-properties":{}}
 ---
 
 # Tání
