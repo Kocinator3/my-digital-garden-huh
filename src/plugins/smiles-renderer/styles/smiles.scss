@@ -6,9 +6,23 @@
   margin: 1rem 0;
 }
 
+.smiles-item {
+  margin: 0;
+}
+
 .smiles-structure {
   display: block;
   width: min(100%, 300px);
   height: auto;
   overflow: visible;
+}
+
+.smiles-source {
+  display: none;
+  max-width: 300px;
+  overflow-wrap: anywhere;
+}
+
+.smiles-error .smiles-source {
+  display: block;
 }

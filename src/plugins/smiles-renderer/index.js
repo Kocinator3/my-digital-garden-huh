@@ -20,7 +20,7 @@ module.exports = {
 
       const figures = structures.map((smiles) => {
         const escaped = md.utils.escapeHtml(smiles);
-        return `<svg class="smiles-structure" data-smiles="${escaped}" role="img" aria-label="Molekulární struktura"></svg>`;
+        return `<figure class="smiles-item"><svg class="smiles-structure" data-smiles="${escaped}" role="img" aria-label="Molekulární struktura"></svg><figcaption class="smiles-source">SMILES: <code>${escaped}</code></figcaption></figure>`;
       });
 
       return `<div class="smiles-structures">${figures.join("\n")}</div>\n`;
