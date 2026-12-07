@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/zsv/politologie/politicka-moc/","created":"2026-11-16T11:47:40.861+01:00","updated":"2026-11-20T09:22:52.802+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/zsv/politologie/politicka-moc/","created":"2026-11-13T09:13:08.674+01:00","updated":"2026-11-20T09:21:50.834+01:00","dg-note-properties":{}}
 ---
 
 - ==🟢Demokracie== - lid, obyvatelé, občané - volby

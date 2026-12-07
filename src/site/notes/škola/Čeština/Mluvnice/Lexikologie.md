@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/cestina/mluvnice/lexikologie/","created":"2026-11-12T18:15:58.078+01:00","updated":"2026-11-23T09:02:48.768+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/cestina/mluvnice/lexikologie/","created":"2026-11-09T08:24:53.733+01:00","updated":"2026-12-07T08:48:38.002+01:00","dg-note-properties":{}}
 ---
 
 **nauka o slovní zásobě**
@@ -72,4 +72,40 @@ Slovo je hlavním, nikoli však výlučným vyjádřením pojmenování. Pojmeno
 
 - Víceslovné slovní spojení je dvou nebo více slov k označení jednoho pojmu. Na rozdíl od sousloví vzniklo rozvedením původně jednoslovného pojmenování: *vykonat návštěvu* z "navštívit" , *provést kontrolu* ze "zkontrolovat", *rodičovská veřejnost* z "rodicě" - ***multiverbalizace***
 - Dochází ovšem i k procesu opačnému a to tedy ***univerbizaci***: např *nákladní auto* ${}\to{}$ *náklaďák*, *uherský salám* ${}\to{}$ *uherák*, *mobilní telefon* ${}\to{}$ *mobil*
-- 
+
+**frazeologismus (frazém, idiom)**
+
+- Frazeologismus je ustálené spojení dvou a více slov k označení jednoho pojmu. Často bývá obrazné, expresivní nebo nespisovné: *na vlastní kůži*, *z bláta do louže*, *tělem i duší*, *křížem krážem*
+- Od multiverbizovaného spojení slov se frazeologismus liší tím, že nevznikl z jednoho slova, a většinou též obrazností.
+- Pro frazeologismy je typické, že jejich význam nelze dobře vystopovat z významu jednotlivých částí daného spojení. Nejméně jedno slovo zde totiž ztrácí či modifikuje svůj původní význam. Zejména máme-li na mysli tuto skutečnost, hovoříme o idiomu.
+- Mnohé frazeologismy lze vymezit jako spojení nevětné povahy (*tělem i duší*), ovšem v promluvě jsou samozřejmě vždy zapojeny do kontextu dané věty: *Věnoval se tomu tělem i duší.*
+- Frazeologismus se stává rčením, pokud se vyjadřuje k nějaké typické situaci.
+
+**Zkratka**
+
+- Zkratka je pojmenování neslovní
+
+# Větné pojmenovací jednotky
+
+- Za pojmenování považujeme pouze ustálená spojení nevětná. Existují ovšem i pojmenovací jednotky věrné, jež označují nikoli jeden pojem, nýbrž myšlenkový celek:
+
+**větný frazeologismus (větný frazém, větný idiom)**
+- **Pořekadlo**
+	- Pořekadlo je ustálená větná formulace lidového původu, která zobecňuje nějakou konkrétní situaci ***bez mravoučné tendence***. Často souvisí s počasím (*pranostika*) či zemědělskými pracemi: *Vrána k vráně sedá*, *rovný rovného si hledá*
+- **Rčení**
+	- je relativně ustálené slovní spojení, které vystihuje nějakou typickou situaci a přiléhavě ji komentuje. Samo o sobě může mít nevětný charakter, v kontextu promluvy se však zapojuje do větné stavby. *Má pod čepicí*, *Jde s kanonem na zajíce*, *Hlas lidu, hlas boží*
+- **Přísloví**
+	- ustálená větná formulace lidového původu, která zobecňuje nějakou zkušenost ***mravoučného charakter***: *Bez práce nejsou koláče*, *Komu se nelení, tomu se zelení*
+
+---
+
+# Vymezení pojmu
+
+- je souhrn podstatných rysů, představ a vztahů, jež si při vnímání daného pojmenování vybavujeme. Může se proměňovat s časem.
+- různá pojmenování mají různý *rozsah významu*, tj. souhrn jednotlivin i skupin, jež dané pojmenování označuje. Např. rozsahem pojmenování *obilí* je konečný počet druhů, které se mezi obili botanicky počítají; pojmenování *savec* má větší rozsah než *šelma psovitá* atp.
+- různý obsah význam slov se označuje též jako významová *nadřazenost*. Celý význam nadřazeného pojmenování je obsažen v každém pojmenování podřazeném; to má ovšem navíc některé rysy, jimiž je jeho význam vymezen a odlišen od jednotky nadřazené i od jiných jednotek podřazených. Např.: *písemnost - kniha - učebnice*
+
+U pojmenování rozlišujeme:
+
+- **věcný (lexikální) význam** - např. věcným významem slova *židle* je "kus nábytku sloužící k sezeníd"
+- **mluvnický (gramatický) význam** - např. mluvnickým významem koncovky -a u některých jmen rodu mužského je 2. pád jednotného čísla; jim lze vyjádřit mj. přívlastek

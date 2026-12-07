@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/fyzika/termodynamika/skupenske-zmeny/","created":"2026-11-26T18:13:37.307+01:00","updated":"2026-11-26T08:18:27.618+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/fyzika/termodynamika/skupenske-zmeny/","created":"2026-11-25T12:16:00.321+01:00","updated":"2026-12-04T12:34:13.444+01:00","dg-note-properties":{}}
 ---
 
 # Tání
@@ -34,3 +34,13 @@ m\cdot l_{t} & =m\cdot c\cdot \Delta t \\
 \Delta t &  = 80˚\text{C}
 \end{aligned}
 $$
+
+# sublimace a desublimace
+
+- přeměna pevného skupenství na plynné a naopak
+- měrné skupenské teplo sublimace je ${}l_{s}=\frac{L_{s}}{m}{}$
+- závisí na teplotě
+- ${}L_{s}{}$ teplo, které pevná látka přijme při dané teplotě (sublimace)
+
+>příklad z přírody - jinovatka
+

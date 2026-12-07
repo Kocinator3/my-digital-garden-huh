@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/zsv/politologie/stat/","created":"2026-11-28T17:32:54.740+01:00","updated":"2026-11-27T11:03:23.260+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/zsv/politologie/stat/","created":"2026-11-27T09:10:31.858+01:00","updated":"2026-12-04T09:25:52.977+01:00","dg-note-properties":{}}
 ---
 
 # Koncepce vzniku státu
@@ -37,3 +37,8 @@ První typologie kdo stojí v čele státu?
 1. **Republika** - "věc veřejná" - v čele stojí všichni občané
 2. **Monarchie** - dědičný monarcha
 3. **Teokracie** - hlavní duchovní vůdce - např. Papež - Vatikán, Írán 
+
+# Nabývání občanství
+
+## 1. udělením
+
