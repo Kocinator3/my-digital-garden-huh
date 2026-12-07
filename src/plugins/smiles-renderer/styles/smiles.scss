@@ -1,0 +1,14 @@
+.smiles-structures {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.smiles-structure {
+  display: block;
+  width: min(100%, 300px);
+  height: auto;
+  overflow: visible;
+}

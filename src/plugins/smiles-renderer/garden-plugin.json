@@ -1,0 +1,13 @@
+{
+  "id": "smiles-renderer",
+  "name": "SMILES Renderer",
+  "version": "1.0.0",
+  "description": "Renders fenced SMILES blocks using SmilesDrawer.",
+  "author": "Vasek",
+  "hooks": "index.js",
+  "styles": ["styles/smiles.scss"],
+  "scripts": ["assets/render-smiles.js"],
+  "slots": {
+    "common.footer": "templates/smiles-library.njk"
+  }
+}

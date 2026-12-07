@@ -1,6 +1,9 @@
 {
   "version": 1,
   "plugins": {
+    "smiles-renderer": {
+      "enabled": true
+    },
     "light-dark-mode": {
       "repo": "oleeskild/garden-plugin-light-dark-mode",
       "installedVersion": "1.0.1",
