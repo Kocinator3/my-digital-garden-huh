@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/chemie/neprechodne-prvky/","created":"2026-11-09T09:32:25.299+01:00","updated":"2026-12-07T10:32:22.986+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/chemie/neprechodne-prvky/","created":"2026-11-09T09:32:25.299+01:00","updated":"2026-12-07T10:42:19.979+01:00","dg-note-properties":{}}
 ---
 
 - z "s" a "p" bloku
@@ -244,6 +244,10 @@ Základní informace
 
 >${}\ce{ 2SO2 + O2 ->[Pt][500^\circ\text{C}] 2SO3 }{}$
 
+```smiles
+O=S(=O)=O
+```
+
 **kyselina siřičitá** ${}\ce{ H2SO3 }{}$
 
 - nelze izolovat z roztoku
@@ -252,8 +256,4 @@ Základní informace
 
  ```smiles
  OS(=O)O
- ```
-
- ```smiles
- CCC(=O)O
  ```
