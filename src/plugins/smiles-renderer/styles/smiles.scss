@@ -12,9 +12,9 @@
 
 .smiles-structure {
   display: block;
-  width: min(100%, 300px);
+  width: auto;
   height: auto;
-  overflow: visible;
+  max-width: 100%;
 }
 
 .smiles-source {
