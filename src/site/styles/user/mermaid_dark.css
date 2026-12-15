@@ -1,6 +1,37 @@
-.theme-dark .mermaid > svg {
-  filter: none !important;
-}
-.mermaid {
+/* Mermaid – dark theme fix pro Obsidian */
+.theme-dark .mermaid {
   background-color: transparent !important;
+}
+
+/* Texty v diagramu */
+.theme-dark .mermaid svg text,
+.theme-dark .mermaid svg .nodeLabel,
+.theme-dark .mermaid svg .edgeLabel {
+  fill: var(--text-normal) !important;
+  color: var(--text-normal) !important;
+}
+
+/* Pozadí uzlů (rect) – poloprůhledné tmavé místo bílého */
+.theme-dark .mermaid svg .node rect,
+.theme-dark .mermaid svg .node polygon,
+.theme-dark .mermaid svg .node path {
+  fill: var(--background-secondary) !important;
+  stroke: var(--background-modifier-border) !important;
+}
+
+/* Čáry / šipky */
+.theme-dark .mermaid svg .edgePath .path,
+.theme-dark .mermaid svg .flowchart-link {
+  stroke: var(--text-muted) !important;
+}
+
+/* Šipky (marker) */
+.theme-dark .mermaid svg .arrowheadPath {
+  fill: var(--text-muted) !important;
+}
+
+/* Sekce / nadpisy */
+.theme-dark .mermaid svg .titleText,
+.theme-dark .mermaid svg .section {
+  fill: var(--text-normal) !important;
 }   
