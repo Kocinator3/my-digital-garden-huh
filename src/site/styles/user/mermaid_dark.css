@@ -1,0 +1,6 @@
+.theme-dark .mermaid > svg {
+  filter: none !important;
+}
+.mermaid {
+  background-color: transparent !important;
+}   
