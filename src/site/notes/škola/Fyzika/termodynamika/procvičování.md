@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/fyzika/termodynamika/procvicovani/","created":"2026-10-20T16:01:21.781+02:00","updated":"2026-12-01T23:08:19.067+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/fyzika/termodynamika/procvicovani/","created":"2026-10-21T20:47:57.894+02:00","updated":"2026-12-01T23:07:13.989+01:00","dg-note-properties":{}}
 ---
 
 $$

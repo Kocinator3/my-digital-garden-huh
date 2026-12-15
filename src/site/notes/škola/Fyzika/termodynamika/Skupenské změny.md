@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/fyzika/termodynamika/skupenske-zmeny/","created":"2026-11-25T12:16:00.321+01:00","updated":"2026-12-04T12:34:13.444+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/fyzika/termodynamika/skupenske-zmeny/","created":"2026-11-26T18:13:37.307+01:00","updated":"2026-12-11T12:25:50.299+01:00","dg-note-properties":{}}
 ---
 
 # Tání
@@ -44,3 +44,45 @@ $$
 
 >příklad z přírody - jinovatka
 
+# vypařování a kapalnění
+
+- vypařování probíhá jen na povrchu kapaliny, probíhá za každé teploty
+- teplota kapaliny při vypařovaní klesá - nejrychlejší částice unikají
+- kapalina přijímá teplo - ${}L_{v}{}$ 
+
+>${}l_{v}=\frac{L_{v}}{m}{}$
+
+- s rostoucí teplotou se skupenské teplo kapaliny zmenšuje
+- var probíhá v celém objemu
+
+>${}t_{v}{}$ teplota varu za normálního tlaku
+>vyšší tlak - vyšší teplota varu
+>tlakový hrnec - příprava potravin
+>
+>- sterilizace nástrojů
+>
+>měrné skupenské teplo varu
+
+$$
+\begin{aligned}
+  & m_{1}=7\,\text{kg} \\
+  & t_{1}=15˚\text{C} \\
+  & c_{1}= 4180\,\text{Jkg}^{-1}\text{K}^{-1}\\
+  & m_{2}=0,5\,\text{kg} \\
+  & t_{2}=328˚\text{C}\\
+  & c_{2}=129\,\text{Jkg}^{-1}\text{K}^{-1} \\  & l_{t}=23200\,\text{Jkg}^{-1} \\
+  & t=?˚\text{C}\\\hline \\
+  & Q_{1} = Q_{2} \\
+  & m_{1}c_{1}\Delta t=m_{2}c_{2}\Delta t +m_{2}l_{t} \\
+  & 
+\end{aligned}
+	$$
+
+$$
+\begin{aligned}
+& m=2\,\text{kg} \\
+& t_{1}=-20˚\text{C} \\
+& t=100˚\text{C} \\
+& 
+\end{aligned}
+$$

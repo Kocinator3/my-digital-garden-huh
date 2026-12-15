@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/cestina/mluvnice/lexikologie/","created":"2026-11-09T08:24:53.733+01:00","updated":"2026-12-07T08:48:38.002+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/cestina/mluvnice/lexikologie/","created":"2026-11-12T18:15:58.078+01:00","updated":"2026-12-14T08:49:41.610+01:00","dg-note-properties":{}}
 ---
 
 **nauka o slovní zásobě**
@@ -109,3 +109,29 @@ U pojmenování rozlišujeme:
 
 - **věcný (lexikální) význam** - např. věcným významem slova *židle* je "kus nábytku sloužící k sezeníd"
 - **mluvnický (gramatický) význam** - např. mluvnickým významem koncovky -a u některých jmen rodu mužského je 2. pád jednotného čísla; jim lze vyjádřit mj. přívlastek
+
+# Konkrétní a abstraktní pojmenvání
+
+>Konkrétní pojmenování označuje předměty hmotné povahy:
+>- *člověk, pes, řeka, hrnec*
+
+>Abstraktní pojmenování označuje skutečnosti a jevy nehmotné povahy:
+>
+>- *štěstí, ústup, radost, chodoba*
+>
+>Někdy hraje roli kontext - srov. *sladkost* (vlastnost nebo pochutina)
+
+Tyto druhy pojmenování se uplatňují pouze u podstatných jmen.
+
+# Jednoznačné a víceznačné pojmenování
+
+**Jednoznačné pojmenování**
+
+- má bez ohledu na kontext vždy pouze jeden a týž věcný význam. Ve slovní zásobě je jich překvapivě málo - např i zdánlivě jednoznačné pojmenování *voda* má hned několik dalších významů, srov.: *samá voda; to byla voda na jeho mlýn; od té doby uběhlo mnoho vody*
+- jsou zejména termíny a vlastní jména.
+- Termín je jednoslovné nebo souslovné pojmenování, které zcela precizně vymezuje věcný význam a rozsah nějakého pojmu pro potřeby odborné komunikace; může být původu domácího (*tvarosloví, člověk rozumný*) i cizího (*morfologie, homo sapiens*). Existuje ovšem nejedno pojmenování jež je v odborném textu termínem, ale mimo něj výrazem neterminologickým , např. *svíčka*. Dokonce existují i termíny ,které mají různé významy v různých kontextech - srov. *indukce* (matematická, fyzikální, logická)
+
+**Víceznačné**
+
+- má podle kontextu více něž jeden věcný význam.
+- využívá se pro slovní hříčky.

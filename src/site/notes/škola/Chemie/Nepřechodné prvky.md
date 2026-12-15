@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/skola/chemie/neprechodne-prvky/","created":"2026-11-09T09:32:25.299+01:00","updated":"2026-12-07T10:43:40.112+01:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/skola/chemie/neprechodne-prvky/","created":"2026-11-12T18:15:55.670+01:00","updated":"2026-12-07T10:51:57.674+01:00","dg-note-properties":{}}
 ---
 
 - z "s" a "p" bloku
@@ -237,7 +237,7 @@ Základní informace
 >${}\ce{ SO2 + H2O -> H2SO3 }{}$ - kyselé deště
 
 ```smiles
-S=O=S
+O=S(=O)
 ```
 
 **oxid sírový** ${}\ce{ SO3 }{}$
